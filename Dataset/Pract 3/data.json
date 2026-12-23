@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Alice",
+        "age": 20,
+        "city": "Sangola"
+    },
+    {
+        "name": "Rahul",
+        "age": 21,
+        "city": "Pune"
+    },
+    {
+        "name": "Priya",
+        "age": 19,
+        "city": "Kolhapur"
+    }
+]
